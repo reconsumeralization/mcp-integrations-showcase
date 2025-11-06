@@ -1,0 +1,27 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+mcpenv/
+
+# Distribution / build artifacts
+dist/
+build/
+*.egg-info/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# Pytest cache
+.pytest_cache/
+
+# Output directories (if not intended to be in image)
+data/
+output/
+reports/
+
+# OS generated files
+.DS_Store
+Thumbs.db 

@@ -1,0 +1,402 @@
+[
+  {
+    "url": "https://www.pulsemcp.com/servers/upstash-context7",
+    "name": "Context7 (Documentation Database)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/chaindead-telegram",
+    "name": "Telegram",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/tuncer-memory-bank",
+    "name": "Memory Bank",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/mastra-docs",
+    "name": "Mastra Docs",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/glips-figma-context",
+    "name": "Figma Context",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/lethain-markdown-library",
+    "name": "Markdown Library",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-git",
+    "name": "Git",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/lpigeon-ros-robot-control",
+    "name": "ROS Robot Control",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/biegehydra-csharp-language-features",
+    "name": "C# Language Features",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/cyproxio-security-tools",
+    "name": "Security Tools Bridge",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-sqlite",
+    "name": "SQLite",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/egoist-fetch",
+    "name": "Fetch (Web Content & YouTube Transcripts)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/juehang-vscode",
+    "name": "VS Code",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/kokoro-tts",
+    "name": "Kokoro TTS",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/basicmachines-memory",
+    "name": "Basic Memory",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/tavily-search",
+    "name": "Tavily Search",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/adamwattis-router",
+    "name": "Router",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-postgres",
+    "name": "PostgreSQL",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/blazickjp-arxiv-mcp-server",
+    "name": "ArXiv",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/govcraft-rust-docs",
+    "name": "Rust Docs",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/adird-corporate-dystopia-toolkit",
+    "name": "Corporate Dystopia Toolkit",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/razorpay",
+    "name": "Razorpay",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/bytebase-dbhub",
+    "name": "DBHub (Universal Database Gateway)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/delorenj-ticketmaster-discovery",
+    "name": "Ticketmaster",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/clerk",
+    "name": "Clerk",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/aws-cost-analysis",
+    "name": "AWS Cost Analysis",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/aws-bedrock-kb-retrieval",
+    "name": "AWS Bedrock Knowledge Base Retrieval",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/groovybugify-aws-security",
+    "name": "AWS Security Inspector",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/sendai-solana-agent-kit",
+    "name": "Solana Agent Kit",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/xgenerationlab-xiyan-mysql",
+    "name": "XiYanSQL (MySQL)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/readingplus-deep-research",
+    "name": "Deep Research",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-demo-everything",
+    "name": "Demo (Everything)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/quantgeekdev-docker-mcp",
+    "name": "Docker",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/sentry-remote",
+    "name": "Sentry (Remote)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/benborla-mysql",
+    "name": "Read MySQL",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/arjunbhuptani-sparkmango",
+    "name": "SparkMango",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/stripe-agent-toolkit",
+    "name": "Stripe Agent Toolkit",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/aws-cdk",
+    "name": "AWS Cloud Development Kit",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/lingo-translation",
+    "name": "Lingo.dev (Translation)",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/opik",
+    "name": "Opik",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-puppeteer",
+    "name": "Puppeteer",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-brave-search",
+    "name": "Brave Search",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/microsoft-playwright-browser-automation",
+    "name": "Playwright Browser Automation",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/boldcommerce-magento2",
+    "name": "Magento 2",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/modelcontextprotocol-knowledge-graph-memory",
+    "name": "Knowledge Graph Memory",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/ivanmurzak-unity",
+    "name": "Unity",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/nickclyde-duckduckgo-search",
+    "name": "DuckDuckGo Search",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/hawstein-reddit",
+    "name": "Reddit",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/mastergo-design-dsl",
+    "name": "MasterGo Design",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  },
+  {
+    "url": "https://www.pulsemcp.com/servers/wenb1n-mysql-database-manager",
+    "name": "MySQL Database Manager",
+    "description": "",
+    "author": "",
+    "repository": "",
+    "tags": []
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "data": {
+    "servers": [
+      {
+        "name": "Test Server 1",
+        "url": "http://test1.com",
+        "description": "A test server with custom MCP implementation",
+        "author": "Tester One",
+        "tags": ["test", "demo", "example", "mcp", "custom-protocol"],
+        "technologies": ["python", "json", "api", "websockets"],
+        "added_at": "2025-03-12T15:30:00Z"
+      },
+      {
+        "name": "Test Server 2",
+        "url": "http://test2.com",
+        "description": "Another test server with advanced features",
+        "author": "Tester One",
+        "tags": ["test", "sample", "mcp", "advanced"],
+        "technologies": ["python", "json", "openai"],
+        "added_at": "2025-03-15T10:20:00Z"
+      },
+      {
+        "name": "Claude MCP Server",
+        "url": "http://claude-mcp.com",
+        "description": "MCP server optimized for Claude AI models",
+        "author": "Claude Team",
+        "tags": ["claude", "ai", "mcp", "production"],
+        "technologies": ["python", "typescript", "anthropic-api"],
+        "added_at": "2025-02-20T08:45:00Z"
+      },
+      {
+        "name": "GPT MCP Implementation",
+        "url": "http://gpt-mcp.com",
+        "description": "MCP server for GPT models integration",
+        "author": "GPT Team",
+        "tags": ["gpt", "ai", "mcp", "integration"],
+        "technologies": ["typescript", "openai-api", "azure"],
+        "added_at": "2025-02-25T14:10:00Z"
+      },
+      {
+        "name": "MCP Debug Server",
+        "url": "http://mcp-debug.com",
+        "description": "Development server with enhanced debugging capabilities",
+        "author": "Debug Team",
+        "tags": ["debug", "development", "mcp", "testing"],
+        "technologies": ["python", "fastapi", "websockets", "logging"],
+        "added_at": "2025-03-05T09:30:00Z"
+      },
+      {
+        "name": "MCP Reference Implementation",
+        "url": "http://mcp-reference.com",
+        "description": "Official reference implementation of MCP protocol",
+        "author": "MCP Working Group",
+        "tags": ["reference", "official", "mcp", "standard"],
+        "technologies": ["python", "json", "websockets", "openapi"],
+        "added_at": "2025-01-15T12:00:00Z"
+      },
+      {
+        "name": "MCP Browser Extension",
+        "url": "http://mcp-extension.com",
+        "description": "Browser extension for MCP protocol integration",
+        "author": "Web Team",
+        "tags": ["browser", "extension", "mcp", "web"],
+        "technologies": ["javascript", "webextension", "chrome", "firefox"],
+        "added_at": "2025-03-20T16:45:00Z"
+      },
+      {
+        "name": "MCP Mobile Client",
+        "url": "http://mcp-mobile.com",
+        "description": "Mobile client implementation of MCP protocol",
+        "author": "Mobile Team",
+        "tags": ["mobile", "client", "mcp", "app"],
+        "technologies": ["react-native", "typescript", "ios", "android"],
+        "added_at": "2025-03-10T11:20:00Z"
+      },
+      {
+        "name": "MCP Python SDK",
+        "url": "http://mcp-python-sdk.com",
+        "description": "Python SDK for MCP protocol development",
+        "author": "SDK Team",
+        "tags": ["sdk", "python", "mcp", "development"],
+        "technologies": ["python", "packaging", "typing", "asyncio"],
+        "added_at": "2025-02-10T10:15:00Z"
+      },
+      {
+        "name": "MCP TypeScript SDK",
+        "url": "http://mcp-ts-sdk.com",
+        "description": "TypeScript SDK for MCP protocol development",
+        "author": "SDK Team",
+        "tags": ["sdk", "typescript", "mcp", "development"],
+        "technologies": ["typescript", "npm", "node", "deno"],
+        "added_at": "2025-02-12T09:30:00Z"
+      }
+    ],
+    "count": 10,
+    "collection_timestamp": "2025-04-29T22:10:00Z"
+  },
+  "metadata": {
+    "collected_at": "2025-04-29T22:10:00Z",
+    "collector": "MCPEcosystemCollector",
+    "version": "0.1.0"
+  }
+} 

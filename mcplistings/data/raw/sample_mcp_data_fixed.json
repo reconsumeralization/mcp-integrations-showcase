@@ -1,0 +1,58 @@
+{
+  "data": {
+    "servers": [
+      {
+        "name": "Test Server 1",
+        "url": "http://test1.com",
+        "description": "A test server with custom MCP implementation",
+        "author": "Tester One",
+        "tags": ["test", "demo", "example", "mcp", "custom-protocol"],
+        "technologies": ["python", "json", "api", "websockets"],
+        "added_at": "2025-03-12T15:30:00Z"
+      },
+      {
+        "name": "Test Server 2",
+        "url": "http://test2.com",
+        "description": "Another test server with advanced features",
+        "author": "Tester One",
+        "tags": ["test", "sample", "mcp", "advanced"],
+        "technologies": ["python", "json", "openai"],
+        "added_at": "2025-03-15T10:20:00Z"
+      },
+      {
+        "name": "Claude MCP Server",
+        "url": "http://claude-mcp.com",
+        "description": "MCP server optimized for Claude AI models",
+        "author": "Claude Team",
+        "tags": ["claude", "ai", "mcp", "production"],
+        "technologies": ["python", "typescript", "anthropic-api"],
+        "added_at": "2025-02-20T08:45:00Z"
+      },
+      {
+        "name": "GPT MCP Implementation",
+        "url": "http://gpt-mcp.com",
+        "description": "MCP server for GPT models integration",
+        "author": "GPT Team",
+        "tags": ["gpt", "ai", "mcp", "integration"],
+        "technologies": ["typescript", "openai-api", "azure"],
+        "added_at": "2025-02-25T14:10:00Z"
+      },
+      {
+        "name": "MCP Reference Implementation",
+        "url": "http://mcp-reference.com",
+        "description": "Official reference implementation of MCP protocol",
+        "author": "MCP Working Group",
+        "tags": ["reference", "official", "mcp", "standard"],
+        "technologies": ["python", "json", "websockets", "openapi"],
+        "added_at": "2025-01-15T12:00:00Z"
+      }
+    ],
+    "count": 5,
+    "collection_timestamp": "2025-04-29T22:10:00Z"
+  },
+  "metadata": {
+    "collected_at": "2025-04-29T22:10:00Z",
+    "collector": "MCPEcosystemCollector",
+    "version": "0.1.0"
+  }
+}

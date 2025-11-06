@@ -1,0 +1,271 @@
+{
+  "data": {
+    "servers": [
+      {
+        "name": "Test Server 1",
+        "url": "http://test1.com",
+        "description": "A test server with custom MCP implementation",
+        "author": "Tester One",
+        "tags": [
+          "test",
+          "demo",
+          "example",
+          "mcp",
+          "custom-protocol"
+        ],
+        "technologies": [
+          "python",
+          "json",
+          "api",
+          "websockets"
+        ],
+        "added_at": "2025-03-12T15:30:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": [
+              "api",
+              "websockets"
+            ]
+          },
+          "organizations": [],
+          "products": [],
+          "people": [
+            "Tester One"
+          ]
+        },
+        "features": {
+          "name_length": 13,
+          "description_length": 44,
+          "tag_count": 5,
+          "technology_count": 4,
+          "has_mcp_tag": 1,
+          "has_ai_tag": 0,
+          "is_production": 0,
+          "entity_technology_count": 3,
+          "entity_organization_count": 0,
+          "entity_product_count": 0,
+          "entity_people_count": 1
+        }
+      },
+      {
+        "name": "Test Server 2",
+        "url": "http://test2.com",
+        "description": "Another test server with advanced features",
+        "author": "Tester One",
+        "tags": [
+          "test",
+          "sample",
+          "mcp",
+          "advanced"
+        ],
+        "technologies": [
+          "python",
+          "json",
+          "openai"
+        ],
+        "added_at": "2025-03-15T10:20:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python"
+            ],
+            "frameworks": [],
+            "libraries": [
+              "openai"
+            ],
+            "tools": []
+          },
+          "organizations": [],
+          "products": [],
+          "people": [
+            "Tester One"
+          ]
+        },
+        "features": {
+          "name_length": 13,
+          "description_length": 42,
+          "tag_count": 4,
+          "technology_count": 3,
+          "has_mcp_tag": 1,
+          "has_ai_tag": 0,
+          "is_production": 0,
+          "entity_technology_count": 2,
+          "entity_organization_count": 0,
+          "entity_product_count": 0,
+          "entity_people_count": 1
+        }
+      },
+      {
+        "name": "Claude MCP Server",
+        "url": "http://claude-mcp.com",
+        "description": "MCP server optimized for Claude AI models",
+        "author": "Claude Team",
+        "tags": [
+          "claude",
+          "ai",
+          "mcp",
+          "production"
+        ],
+        "technologies": [
+          "python",
+          "typescript",
+          "anthropic-api"
+        ],
+        "added_at": "2025-02-20T08:45:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python",
+              "typescript"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": []
+          },
+          "organizations": [
+            "Claude Team"
+          ],
+          "products": [
+            "Claude MCP Server"
+          ],
+          "people": []
+        },
+        "features": {
+          "name_length": 17,
+          "description_length": 41,
+          "tag_count": 4,
+          "technology_count": 3,
+          "has_mcp_tag": 1,
+          "has_ai_tag": 1,
+          "is_production": 1,
+          "entity_technology_count": 2,
+          "entity_organization_count": 1,
+          "entity_product_count": 1,
+          "entity_people_count": 0
+        }
+      },
+      {
+        "name": "GPT MCP Implementation",
+        "url": "http://gpt-mcp.com",
+        "description": "MCP server for GPT models integration",
+        "author": "GPT Team",
+        "tags": [
+          "gpt",
+          "ai",
+          "mcp",
+          "integration"
+        ],
+        "technologies": [
+          "typescript",
+          "openai-api",
+          "azure"
+        ],
+        "added_at": "2025-02-25T14:10:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "typescript"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": []
+          },
+          "organizations": [
+            "GPT Team"
+          ],
+          "products": [
+            "GPT MCP Implementation"
+          ],
+          "people": []
+        },
+        "features": {
+          "name_length": 22,
+          "description_length": 37,
+          "tag_count": 4,
+          "technology_count": 3,
+          "has_mcp_tag": 1,
+          "has_ai_tag": 1,
+          "is_production": 0,
+          "entity_technology_count": 1,
+          "entity_organization_count": 1,
+          "entity_product_count": 1,
+          "entity_people_count": 0
+        }
+      },
+      {
+        "name": "MCP Reference Implementation",
+        "url": "http://mcp-reference.com",
+        "description": "Official reference implementation of MCP protocol",
+        "author": "MCP Working Group",
+        "tags": [
+          "reference",
+          "official",
+          "mcp",
+          "standard"
+        ],
+        "technologies": [
+          "python",
+          "json",
+          "websockets",
+          "openapi"
+        ],
+        "added_at": "2025-01-15T12:00:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": [
+              "websockets"
+            ]
+          },
+          "organizations": [],
+          "products": [
+            "MCP Reference Implementation"
+          ],
+          "people": []
+        },
+        "features": {
+          "name_length": 28,
+          "description_length": 49,
+          "tag_count": 4,
+          "technology_count": 4,
+          "has_mcp_tag": 1,
+          "has_ai_tag": 0,
+          "is_production": 0,
+          "entity_technology_count": 2,
+          "entity_organization_count": 0,
+          "entity_product_count": 1,
+          "entity_people_count": 0
+        }
+      }
+    ],
+    "features": {
+      "total_servers": 5,
+      "unique_tag_count": 15,
+      "unique_technology_count": 10,
+      "unique_author_count": 4,
+      "avg_tag_count": 4.2,
+      "avg_technology_count": 3.4
+    },
+    "count": 5,
+    "engineering_timestamp": "2025-04-30T01:32:26.774029"
+  },
+  "metadata": {
+    "processor": "FeatureEngineer",
+    "processed_at": "2025-04-30T01:32:26.774029",
+    "version": "0.1.0",
+    "lineage": {
+      "previous_processor": "EntityExtractor",
+      "previous_processed_at": "2025-04-30T01:32:20.761450",
+      "source_collector": "MCPEcosystemCollector"
+    }
+  }
+}

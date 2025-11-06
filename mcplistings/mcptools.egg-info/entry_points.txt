@@ -1,0 +1,3 @@
+[console_scripts]
+mcptools = mcptools.__main__:main
+mcptools-pipeline = mcptools.cli:main

@@ -1,0 +1,59 @@
+{
+  "components": {
+    "ecosystem_collector": {
+      "type": "collector",
+      "path": "mcptools\\market_intel\\collectors\\ecosystem_collector.py",
+      "class_name": "MCPEcosystemCollector",
+      "last_generated": "2025-04-29T21:01:15.631302"
+    },
+    "product_hunt_collector": {
+      "type": "collector",
+      "path": "mcptools\\market_intel\\collectors\\product_hunt_collector.py",
+      "class_name": "ProductHuntCollector",
+      "last_generated": "2025-04-29T21:01:15.632332"
+    },
+    "realtime_collector": {
+      "type": "collector",
+      "path": "mcptools\\market_intel\\collectors\\realtime_collector.py",
+      "class_name": "RealTimeDataCollector",
+      "last_generated": "2025-04-29T21:01:15.632332"
+    },
+    "data_cleaner": {
+      "type": "processor",
+      "path": "mcptools\\market_intel\\processors\\data_cleaner.py",
+      "class_name": "DataCleaner",
+      "last_generated": "2025-04-29T21:01:15.633332"
+    },
+    "entity_extractor": {
+      "type": "processor",
+      "path": "mcptools\\market_intel\\processors\\entity_extractor.py",
+      "class_name": "EntityExtractor",
+      "last_generated": "2025-04-29T21:01:15.634327"
+    },
+    "feature_engineer": {
+      "type": "processor",
+      "path": "mcptools\\market_intel\\processors\\feature_engineer.py",
+      "class_name": "FeatureEngineer",
+      "last_generated": "2025-04-29T21:01:15.634327"
+    },
+    "trend_analyzer": {
+      "type": "analyzer",
+      "path": "mcptools\\market_intel\\analyzers\\trend_analyzer.py",
+      "class_name": "TrendAnalyzer",
+      "last_generated": "2025-04-29T21:04:19.042175"
+    },
+    "report_generator": {
+      "type": "analyzer",
+      "path": "mcptools\\market_intel\\analyzers\\report_generator.py",
+      "class_name": "ReportGenerator",
+      "last_generated": "2025-04-29T21:04:19.042710"
+    },
+    "visualizer": {
+      "type": "analyzer",
+      "path": "mcptools\\market_intel\\analyzers\\visualizer.py",
+      "class_name": "Visualizer",
+      "last_generated": "2025-04-29T21:04:19.043923"
+    }
+  },
+  "last_updated": "2025-04-30T03:41:38.449058"
+}

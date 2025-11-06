@@ -1,0 +1,4 @@
+pyautogui>=0.9.54
+pytesseract>=0.3.10
+pillow>=9.0.0
+mcp>=1.6.0

@@ -1,0 +1,226 @@
+{
+  "data": {
+    "servers": [
+      {
+        "name": "Test Server 1",
+        "url": "http://test1.com",
+        "description": "A test server with custom MCP implementation",
+        "author": "Tester One",
+        "tags": [
+          "test",
+          "demo",
+          "example",
+          "mcp",
+          "custom-protocol"
+        ],
+        "technologies": [
+          "python",
+          "json",
+          "api",
+          "websockets"
+        ],
+        "added_at": "2025-03-12T15:30:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": [
+              "api",
+              "websockets"
+            ]
+          },
+          "organizations": [],
+          "products": [],
+          "people": [
+            "Tester One"
+          ]
+        }
+      },
+      {
+        "name": "Test Server 2",
+        "url": "http://test2.com",
+        "description": "Another test server with advanced features",
+        "author": "Tester One",
+        "tags": [
+          "test",
+          "sample",
+          "mcp",
+          "advanced"
+        ],
+        "technologies": [
+          "python",
+          "json",
+          "openai"
+        ],
+        "added_at": "2025-03-15T10:20:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python"
+            ],
+            "frameworks": [],
+            "libraries": [
+              "openai"
+            ],
+            "tools": []
+          },
+          "organizations": [],
+          "products": [],
+          "people": [
+            "Tester One"
+          ]
+        }
+      },
+      {
+        "name": "Claude MCP Server",
+        "url": "http://claude-mcp.com",
+        "description": "MCP server optimized for Claude AI models",
+        "author": "Claude Team",
+        "tags": [
+          "claude",
+          "ai",
+          "mcp",
+          "production"
+        ],
+        "technologies": [
+          "python",
+          "typescript",
+          "anthropic-api"
+        ],
+        "added_at": "2025-02-20T08:45:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python",
+              "typescript"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": []
+          },
+          "organizations": [
+            "Claude Team"
+          ],
+          "products": [
+            "Claude MCP Server"
+          ],
+          "people": []
+        }
+      },
+      {
+        "name": "GPT MCP Implementation",
+        "url": "http://gpt-mcp.com",
+        "description": "MCP server for GPT models integration",
+        "author": "GPT Team",
+        "tags": [
+          "gpt",
+          "ai",
+          "mcp",
+          "integration"
+        ],
+        "technologies": [
+          "typescript",
+          "openai-api",
+          "azure"
+        ],
+        "added_at": "2025-02-25T14:10:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "typescript"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": []
+          },
+          "organizations": [
+            "GPT Team"
+          ],
+          "products": [
+            "GPT MCP Implementation"
+          ],
+          "people": []
+        }
+      },
+      {
+        "name": "MCP Reference Implementation",
+        "url": "http://mcp-reference.com",
+        "description": "Official reference implementation of MCP protocol",
+        "author": "MCP Working Group",
+        "tags": [
+          "reference",
+          "official",
+          "mcp",
+          "standard"
+        ],
+        "technologies": [
+          "python",
+          "json",
+          "websockets",
+          "openapi"
+        ],
+        "added_at": "2025-01-15T12:00:00Z",
+        "entities": {
+          "technologies": {
+            "languages": [
+              "python"
+            ],
+            "frameworks": [],
+            "libraries": [],
+            "tools": [
+              "websockets"
+            ]
+          },
+          "organizations": [],
+          "products": [
+            "MCP Reference Implementation"
+          ],
+          "people": []
+        }
+      }
+    ],
+    "entities": {
+      "technologies": {
+        "languages": {
+          "python": 4,
+          "typescript": 2
+        },
+        "frameworks": {},
+        "libraries": {
+          "openai": 1
+        },
+        "tools": {
+          "api": 1,
+          "websockets": 2
+        }
+      },
+      "organizations": {
+        "Claude Team": 1,
+        "GPT Team": 1
+      },
+      "products": {
+        "Claude MCP Server": 1,
+        "GPT MCP Implementation": 1,
+        "MCP Reference Implementation": 1
+      },
+      "people": {
+        "Tester One": 2
+      }
+    },
+    "count": 5,
+    "extraction_timestamp": "2025-04-30T01:32:20.761450"
+  },
+  "metadata": {
+    "processor": "EntityExtractor",
+    "processed_at": "2025-04-30T01:32:20.761450",
+    "version": "0.1.0",
+    "lineage": {
+      "previous_processor": "DataCleaner",
+      "previous_processed_at": "2025-04-30T01:32:14.981151",
+      "source_collector": "MCPEcosystemCollector"
+    }
+  }
+}
